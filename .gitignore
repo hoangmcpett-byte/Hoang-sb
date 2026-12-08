@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+.env
+backend/data/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
